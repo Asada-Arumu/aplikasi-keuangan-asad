@@ -1,8 +1,13 @@
 # Buku Kas — Aplikasi Catatan Keuangan Pribadi
 
+Nama: Muhammad Asad Al-Mursalin
+NIM: 23552011461
+Kelas: TIF RM 23B 
+Tema Aplikasi: Productivity Tools (Catatan Keuangan Pribadi) 
+
 ## Deskripsi
 
-**Buku Kas** adalah aplikasi web full-stack untuk mencatat dan memantau keuangan pribadi. Pengguna dapat membuat **Kategori** (contoh: Gaji, Makan, Transportasi) yang ditandai sebagai *pemasukan* atau *pengeluaran*, lalu mencatat **Transaksi** yang terhubung ke kategori tersebut. Dashboard menampilkan ringkasan total pemasukan, pengeluaran, saldo, dan grafik total per kategori.
+**Buku Kas** adalah aplikasi web full-stack untuk mencatat dan memantau keuangan pribadi. Pengguna dapat membuat **Kategori** (contoh: Gaji, Makan, Transportasi) yang ditandai sebagai pemasukan atau pengeluaran, lalu mencatat **Transaksi** yang terhubung ke kategori tersebut. Dashboard menampilkan ringkasan total pemasukan, pengeluaran, saldo, dan grafik total per kategori.
 
 Aplikasi ini dibuat untuk memenuhi tugas UAS Pemrograman Web 2 — Program Studi Teknik Informatika, Universitas Teknologi Bandung.
 
