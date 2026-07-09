@@ -1,9 +1,6 @@
 # Buku Kas — Aplikasi Catatan Keuangan Pribadi
 
-Nama: Muhammad Asad Al-Mursalin
-NIM: 23552011461
-Kelas: TIF RM 23B 
-Tema Aplikasi: Productivity Tools (Catatan Keuangan Pribadi) 
+Nama: Muhammad Asad Al-Mursalin, NIM: 23552011461, Kelas: TIF RM 23B, Tema Aplikasi: Productivity Tools (Catatan Keuangan Pribadi) 
 
 ## Deskripsi
 
