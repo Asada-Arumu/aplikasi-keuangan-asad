@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f6f4ee;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 35px,
+    #e4dfd0 36px
+  );
+  color: #1f2a24;
+}
+
+.no-ledger-lines {
+  background-image: none;
+}
